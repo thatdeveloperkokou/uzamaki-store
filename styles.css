@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+body{
+    font-family: 'Roboto',sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+display: flex;
+align-items: center;
+padding: 8px 16px;
+background-color: #FA9427;
+}
+
+.container{
+    display: flex;
+    flex-basis: 1000px;
+    margin: 0 auto;
+}
+
+.logo{
+   font-family:"Asimovian", sans-serif;
+   font-weight: 700;
+   font-style: normal;
+   font-size: 24px;
+   color:white;
+}
+
+ul{
+    display: flex;
+    gap:16px;
+    margin-left: auto;
+    list-style-type: none;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+a{
+    text-decoration: none;
+    color: #181818;
+    font-size: 18px;
+}
+
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FA9427;
+    padding: 8px 16px;
+}
+
+.hero-container{
+    display: flex;
+    flex-basis: 1000px;
+    justify-content: center;
+    flex-wrap: wrap-reverse;
+    margin: 48px auto;
+    gap: 100px;
+}
+
+.hero-img{
+    background-color:#e5e7eb;
+    background-size:cover;
+    background-image: url(./images/sasuke-hero.webp);
+    flex-basis: 450px;
+    height: 300px;
+    margin-bottom: 24px;
+    box-shadow: rgba(34, 34, 33, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+.hero-text{
+    flex-basis: 450px;
+}
+
+h1{
+    font-size: 48px;
+    font-weight: 900;
+    color: #FA9427;
+    background-color: #0f0d0b;
+    margin-bottom: 10px;
+    padding: 0 8px;
+    width: 220px;
+}
+
+.long-text{
+    width: 270px;
+}
+
+.hero-para{
+    font-size: 20px;
+    color: black;
+    margin-bottom: 16px;
+    
+}
+
+button{
+    background-color: #3882f6;
+    color: #f9faf8;
+    font-size: 18px;
+    padding: 8px 24px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+h2{
+    text-align: center;
+    margin-top: 48px;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.card-img{
+    width: 200px;
+    height: 200px;
+    border: 2px solid #3882f6;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;
+}
+
+.info-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-container{
+    display: flex;
+    flex-basis: 1000px;
+    margin: 48px auto;
+    padding: 8px 16px;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width: 200px;
+}
+
+.card>p{
+    text-align: center;
+    font-size: 18px;
+    color: #1f2937;
+}
+
+.card>h3{
+    text-align: center; 
+    color: #181d24;
+}
+
+.quote-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e5e7eb;
+}
+
+.quote-container{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 800px;
+    margin: 48px 0px;
+    padding: 8px 16px;
+}
+
+.quote{
+    font-size: 36px;
+    color: #1f2937;
+    font-style:italic;
+    font-weight: 300;
+}
+
+.author{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 24px;
+    color: #1f2937;
+    font-weight: 700;
+}
+
+.signup-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-container{
+    display: flex;
+    justify-content: space-around;
+    flex-basis: 1000px;
+    background-color: #FA9427;
+    color: #181d24;
+    margin: 48px 8px;
+    border-radius: 12px;
+    padding: 36px 16px;
+}
+
+.cta{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.cta-text{
+    font-size: 18px;
+    color: #181818;
+}
+
+.cta-button{
+    border:2px solid rgb(20, 20, 20);
+    background-color: #3882f6;
+    font-size: 18px;
+    padding: 8px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    align-self: flex-end;
+}
+
+.footer{
+    background-color: #1f2937;
+}
+
+.copyright{
+    text-align: center;
+    margin: 32px 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #f9faf8;
+}
